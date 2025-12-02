@@ -1,0 +1,3144 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/1/2025 9:55:54 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="FABIANA"
+  DTS:CreatorName="FABIANA\fabia"
+  DTS:DTSID="{57EC8B70-1701-4DBB-93DA-985E5DB77959}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1008.3"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Depositos"
+  DTS:PackageType="5"
+  DTS:VersionBuild="17"
+  DTS:VersionGUID="{C052A75D-F3AF-4D4A-8EFF-2844BC71320B}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[FABIANA.BnacoDB2]"
+      DTS:CreationName="ADO.NET:System.Data.OleDb.OleDbConnection, System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+      DTS:DTSID="{526D4AA9-6CD9-45E6-A5C2-1D9C650FC2E9}"
+      DTS:ObjectName="FABIANA.BnacoDB2">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Data Source=FABIANA;Initial Catalog=BnacoDB2;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[FABIANA.BnacoDB21]"
+      DTS:CreationName="ADO.NET:Microsoft.Data.SqlClient.SqlConnection, Microsoft.Data.SqlClient, Version=5.0.0.0, Culture=neutral, PublicKeyToken=23ec7fc2d6eaa4a5"
+      DTS:DTSID="{4E9D0870-9326-42E9-A4C3-3557E6515B68}"
+      DTS:ObjectName="FABIANA.BnacoDB21">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Data Source=FABIANA;Initial Catalog=BnacoDB2;Integrated Security=True;Trust Server Certificate=True;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[FABIANA.BnacoDB21 1]"
+      DTS:CreationName="ADO.NET:Microsoft.Data.SqlClient.SqlConnection, Microsoft.Data.SqlClient, Version=5.0.0.0, Culture=neutral, PublicKeyToken=23ec7fc2d6eaa4a5"
+      DTS:DTSID="{7EAADEC0-C616-4431-B93C-561CCC18401B}"
+      DTS:ObjectName="FABIANA.BnacoDB21 1">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Data Source=FABIANA;Initial Catalog=BnacoDB2;Integrated Security=True;Trust Server Certificate=True;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[FABIANA.BnacoDB21 2]"
+      DTS:CreationName="ADO.NET:Microsoft.Data.SqlClient.SqlConnection, Microsoft.Data.SqlClient, Version=5.0.0.0, Culture=neutral, PublicKeyToken=23ec7fc2d6eaa4a5"
+      DTS:DTSID="{10F2A4DA-E7BD-47F1-92F3-008A1D6BDAFB}"
+      DTS:ObjectName="FABIANA.BnacoDB21 2">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Data Source=FABIANA;Initial Catalog=BnacoDB2;Integrated Security=True;Trust Server Certificate=True;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[FABIANA.DepositosDW]"
+      DTS:CreationName="ADO.NET:Microsoft.Data.SqlClient.SqlConnection, Microsoft.Data.SqlClient, Version=5.0.0.0, Culture=neutral, PublicKeyToken=23ec7fc2d6eaa4a5"
+      DTS:DTSID="{44DF62FE-C632-4B85-8953-D110A1A8E8D3}"
+      DTS:ObjectName="FABIANA.DepositosDW">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Data Source=FABIANA;Initial Catalog=DepositosDW;Integrated Security=True;Trust Server Certificate=True;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[FABIANA.DepositosDW 1]"
+      DTS:CreationName="ADO.NET:Microsoft.Data.SqlClient.SqlConnection, Microsoft.Data.SqlClient, Version=5.0.0.0, Culture=neutral, PublicKeyToken=23ec7fc2d6eaa4a5"
+      DTS:DTSID="{004C9C2B-249F-44FB-A80B-9EAF7AEE05FD}"
+      DTS:ObjectName="FABIANA.DepositosDW 1">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Data Source=FABIANA;Initial Catalog=DepositosDW;Integrated Security=True;Trust Server Certificate=True;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[FABIANA.DepositosDW 2]"
+      DTS:CreationName="ADO.NET:Microsoft.Data.SqlClient.SqlConnection, Microsoft.Data.SqlClient, Version=5.0.0.0, Culture=neutral, PublicKeyToken=23ec7fc2d6eaa4a5"
+      DTS:DTSID="{9DCA7F03-8E51-4F00-9D2D-DD5EEAA8014F}"
+      DTS:ObjectName="FABIANA.DepositosDW 2">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Data Source=FABIANA;Initial Catalog=DepositosDW;Integrated Security=True;Trust Server Certificate=True;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[FABIANA.DepositosDW 3]"
+      DTS:CreationName="ADO.NET:Microsoft.Data.SqlClient.SqlConnection, Microsoft.Data.SqlClient, Version=5.0.0.0, Culture=neutral, PublicKeyToken=23ec7fc2d6eaa4a5"
+      DTS:DTSID="{D86821E7-92ED-4D18-98B3-4F8F78D0FC73}"
+      DTS:ObjectName="FABIANA.DepositosDW 3">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Data Source=FABIANA;Initial Catalog=DepositosDW;Integrated Security=True;Trust Server Certificate=True;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[FABIANA.DepositosDW 4]"
+      DTS:CreationName="ADO.NET:Microsoft.Data.SqlClient.SqlConnection, Microsoft.Data.SqlClient, Version=5.0.0.0, Culture=neutral, PublicKeyToken=23ec7fc2d6eaa4a5"
+      DTS:DTSID="{99609A82-CD09-4963-B263-550A20DD8EA9}"
+      DTS:ObjectName="FABIANA.DepositosDW 4">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Data Source=FABIANA;Initial Catalog=DepositosDW;Integrated Security=True;Trust Server Certificate=True;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[FABIANA.DepositosDW1]"
+      DTS:CreationName="ADO.NET:System.Data.OleDb.OleDbConnection, System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+      DTS:DTSID="{9BB87E77-6DC0-48C2-94F4-86D983AD4D8F}"
+      DTS:ObjectName="FABIANA.DepositosDW1">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Data Source=FABIANA;Initial Catalog=DepositosDW;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[localhost.BnacoDB2]"
+      DTS:CreationName="ADO.NET:System.Data.OleDb.OleDbConnection, System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+      DTS:DTSID="{70A50A70-D3EB-4BD7-B840-B3758C84666F}"
+      DTS:ObjectName="localhost.BnacoDB2">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Data Source=localhost;Initial Catalog=BnacoDB2;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[localhost.DepositosDW]"
+      DTS:CreationName="ADO.NET:System.Data.OleDb.OleDbConnection, System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+      DTS:DTSID="{005BD644-DEE7-4365-9E9E-981D18BFCEBA}"
+      DTS:ObjectName="localhost.DepositosDW">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Data Source=localhost;Initial Catalog=DepositosDW;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\DIM_CANAL"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{5C79515B-660A-4E52-804B-13AC6B462BFE}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="DIM_CANAL"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\DIM_CANAL\ADO NET Destination"
+              componentClassID="Microsoft.ManagedComponentHost"
+              contactInfo="Loads data into an ADO.NET-compliant database that uses a database table or view. Load data into a new or existing table. For example, use an ADO.NET provider for ODBC to load data into an ODBC destination.;Microsoft Corporation; Microsoft SQL Server; © Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;2"
+              description="Loads data into an ADO.NET-compliant database that uses a database table or view. Load data into a new or existing table. For example, use an ADO.NET provider for ODBC to load data into an ODBC destination."
+              name="ADO NET Destination"
+              usesDispositions="true"
+              version="2">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="The Destination database table name."
+                  expressionType="Notify"
+                  name="TableOrViewName"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">[dw].[DIM_CANAL]</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specify the number of rows per batch. The default is 0 which uses the same size as SSIS internal buffer. "
+                  expressionType="Notify"
+                  name="BatchSize">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out. A value of 0 indicates infinite time-out. "
+                  expressionType="Notify"
+                  name="CommandTimeout">30</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether to use the SqlBulkCopy interface to improve the performance of bulk insert operations. Only certain providers support this interface."
+                  expressionType="Notify"
+                  name="UseBulkInsertWhenPossible">true</property>
+                <property
+                  dataType="System.String"
+                  name="UserComponentTypeName">Microsoft.ADONETDestination</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DIM_CANAL\ADO NET Destination.Connections[IDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.DepositosDW]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.DepositosDW]"
+                  description="Managed connection manager"
+                  name="IDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DIM_CANAL\ADO NET Destination.Inputs[ADO NET Destination Input]"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="ADO NET Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DIM_CANAL\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[CanalId]"
+                      cachedDataType="i8"
+                      cachedName="CanalId"
+                      externalMetadataColumnId="Package\DIM_CANAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CanalId]"
+                      lineageId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[CanalId]" />
+                    <inputColumn
+                      refId="Package\DIM_CANAL\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[CodigoCanal]"
+                      cachedDataType="wstr"
+                      cachedLength="16"
+                      cachedName="CodigoCanal"
+                      externalMetadataColumnId="Package\DIM_CANAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CodigoCanal]"
+                      lineageId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[CodigoCanal]" />
+                    <inputColumn
+                      refId="Package\DIM_CANAL\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[NombreCanal]"
+                      cachedDataType="wstr"
+                      cachedLength="64"
+                      cachedName="NombreCanal"
+                      externalMetadataColumnId="Package\DIM_CANAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[NombreCanal]"
+                      lineageId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[NombreCanal]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DIM_CANAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CanalKey]"
+                      dataType="i4"
+                      name="CanalKey" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_CANAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CanalId]"
+                      dataType="i8"
+                      name="CanalId" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_CANAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CodigoCanal]"
+                      dataType="wstr"
+                      length="32"
+                      name="CodigoCanal" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_CANAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[NombreCanal]"
+                      dataType="wstr"
+                      length="128"
+                      name="NombreCanal" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DIM_CANAL\ADO NET Destination.Outputs[ADO NET Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="ADO NET Destination Error Output"
+                  synchronousInputId="Package\DIM_CANAL\ADO NET Destination.Inputs[ADO NET Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_CANAL\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DIM_CANAL\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DIM_CANAL\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DIM_CANAL\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DIM_CANAL\ADO NET Source"
+              componentClassID="Microsoft.ManagedComponentHost"
+              contactInfo="Consumes data from SQL Server, OLE DB, ODBC, or Oracle, using the corresponding .NET Framework data provider. Use a Transact-SQL statement to define the result set. For example, extract data from SQL Server with the .NET Framework data provider for SQL Server.;Microsoft Corporation; Microsoft SQL Server; © Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="Consumes data from SQL Server, OLE DB, ODBC, or Oracle, using the corresponding .NET Framework data provider. Use a Transact-SQL statement to define the result set. For example, extract data from SQL Server with the .NET Framework data provider for SQL Server."
+              name="ADO NET Source"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifies the SQL statement used by the component to extract data."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT DISTINCT
+    ca.CanalId,
+    ca.Codigo AS CodigoCanal,
+    ca.Nombre AS NombreCanal
+FROM BnacoDB2.canales.Canal ca
+WHERE ca.Estado = 1
+  AND EXISTS (
+      SELECT 1 
+      FROM BnacoDB2.depositos.TransaccionDeposito td
+      WHERE td.CanalId = ca.CanalId
+        AND td.Estado = 1
+  )
+  AND NOT EXISTS (
+      SELECT 1 
+      FROM DepositosDW.dw.DIM_CANAL d
+      WHERE d.CanalId = ca.CanalId
+  );</property>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">30</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether to allow non-string external columns to be implicitly converted to strings at the output columns."
+                  name="AllowImplicitStringConversion">true</property>
+                <property
+                  dataType="System.String"
+                  description="The Source database table name."
+                  expressionType="Notify"
+                  name="TableOrViewName"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specify the mode to retrieve external column information"
+                  name="AccessMode"
+                  typeConverter="Microsoft.SqlServer.Dts.Pipeline.DataReaderSourceAdapter+EnumToStringConverter">2</property>
+                <property
+                  dataType="System.String"
+                  name="UserComponentTypeName">Microsoft.DataReaderSourceAdapter</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DIM_CANAL\ADO NET Source.Connections[IDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.BnacoDB2]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.BnacoDB2]"
+                  description="Managed connection manager"
+                  name="IDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Output]"
+                  name="ADO NET Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[CanalId]"
+                      dataType="i8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[CanalId]"
+                      lineageId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[CanalId]"
+                      name="CanalId"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[CodigoCanal]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[CodigoCanal]"
+                      length="16"
+                      lineageId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[CodigoCanal]"
+                      name="CodigoCanal"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[NombreCanal]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[NombreCanal]"
+                      length="64"
+                      lineageId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[NombreCanal]"
+                      name="NombreCanal"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[CanalId]"
+                      dataType="i8"
+                      name="CanalId" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[CodigoCanal]"
+                      dataType="wstr"
+                      length="16"
+                      name="CodigoCanal" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[NombreCanal]"
+                      dataType="wstr"
+                      length="64"
+                      name="NombreCanal" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Error Output]"
+                  isErrorOut="true"
+                  name="ADO NET Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[CanalId]"
+                      dataType="i8"
+                      lineageId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[CanalId]"
+                      name="CanalId" />
+                    <outputColumn
+                      refId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[CodigoCanal]"
+                      dataType="wstr"
+                      length="16"
+                      lineageId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[CodigoCanal]"
+                      name="CodigoCanal" />
+                    <outputColumn
+                      refId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[NombreCanal]"
+                      dataType="wstr"
+                      length="64"
+                      lineageId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[NombreCanal]"
+                      name="NombreCanal" />
+                    <outputColumn
+                      refId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\DIM_CANAL.Paths[ADO NET Source Output]"
+              endId="Package\DIM_CANAL\ADO NET Destination.Inputs[ADO NET Destination Input]"
+              name="ADO NET Source Output"
+              startId="Package\DIM_CANAL\ADO NET Source.Outputs[ADO NET Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\DIM_CLIENTE"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{95EF4F75-77E7-4A1C-91D3-1EA2D44684E9}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="DIM_CLIENTE"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\DIM_CLIENTE\ADO NET Destination"
+              componentClassID="Microsoft.ManagedComponentHost"
+              contactInfo="Loads data into an ADO.NET-compliant database that uses a database table or view. Load data into a new or existing table. For example, use an ADO.NET provider for ODBC to load data into an ODBC destination.;Microsoft Corporation; Microsoft SQL Server; © Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;2"
+              description="Loads data into an ADO.NET-compliant database that uses a database table or view. Load data into a new or existing table. For example, use an ADO.NET provider for ODBC to load data into an ODBC destination."
+              name="ADO NET Destination"
+              usesDispositions="true"
+              version="2">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="The Destination database table name."
+                  expressionType="Notify"
+                  name="TableOrViewName"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">[dw].[DIM_CLIENTE]</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specify the number of rows per batch. The default is 0 which uses the same size as SSIS internal buffer. "
+                  expressionType="Notify"
+                  name="BatchSize">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out. A value of 0 indicates infinite time-out. "
+                  expressionType="Notify"
+                  name="CommandTimeout">30</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether to use the SqlBulkCopy interface to improve the performance of bulk insert operations. Only certain providers support this interface."
+                  expressionType="Notify"
+                  name="UseBulkInsertWhenPossible">true</property>
+                <property
+                  dataType="System.String"
+                  name="UserComponentTypeName">Microsoft.ADONETDestination</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DIM_CLIENTE\ADO NET Destination.Connections[IDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.DepositosDW]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.DepositosDW]"
+                  description="Managed connection manager"
+                  name="IDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input]"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="ADO NET Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[ClienteId]"
+                      cachedDataType="i8"
+                      cachedName="ClienteId"
+                      externalMetadataColumnId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[ClienteId]"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[ClienteId]" />
+                    <inputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[TipoCliente]"
+                      cachedDataType="wstr"
+                      cachedLength="16"
+                      cachedName="TipoCliente"
+                      externalMetadataColumnId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[TipoCliente]"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[TipoCliente]" />
+                    <inputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[PersonaId]"
+                      cachedDataType="i8"
+                      cachedName="PersonaId"
+                      externalMetadataColumnId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[PersonaId]"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[PersonaId]" />
+                    <inputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[OrganizacionId]"
+                      cachedDataType="i8"
+                      cachedName="OrganizacionId"
+                      externalMetadataColumnId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[OrganizacionId]"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[OrganizacionId]" />
+                    <inputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[NombreCompleto]"
+                      cachedDataType="wstr"
+                      cachedLength="201"
+                      cachedName="NombreCompleto"
+                      externalMetadataColumnId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[NombreCompleto]"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[NombreCompleto]" />
+                    <inputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[Genero]"
+                      cachedDataType="wstr"
+                      cachedLength="7"
+                      cachedName="Genero"
+                      externalMetadataColumnId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[Genero]"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[Genero]" />
+                    <inputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[NacionalidadPais]"
+                      cachedDataType="wstr"
+                      cachedLength="128"
+                      cachedName="NacionalidadPais"
+                      externalMetadataColumnId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[NacionalidadPais]"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[NacionalidadPais]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[ClienteKey]"
+                      dataType="i4"
+                      name="ClienteKey" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[ClienteId]"
+                      dataType="i8"
+                      name="ClienteId" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[TipoCliente]"
+                      dataType="wstr"
+                      length="16"
+                      name="TipoCliente" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[PersonaId]"
+                      dataType="i8"
+                      name="PersonaId" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[OrganizacionId]"
+                      dataType="i8"
+                      name="OrganizacionId" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[NombreCompleto]"
+                      dataType="wstr"
+                      length="300"
+                      name="NombreCompleto" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[Genero]"
+                      dataType="wstr"
+                      length="15"
+                      name="Genero" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[NacionalidadPais]"
+                      dataType="wstr"
+                      length="100"
+                      name="NacionalidadPais" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DIM_CLIENTE\ADO NET Destination.Outputs[ADO NET Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="ADO NET Destination Error Output"
+                  synchronousInputId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DIM_CLIENTE\ADO NET Source"
+              componentClassID="Microsoft.ManagedComponentHost"
+              contactInfo="Consumes data from SQL Server, OLE DB, ODBC, or Oracle, using the corresponding .NET Framework data provider. Use a Transact-SQL statement to define the result set. For example, extract data from SQL Server with the .NET Framework data provider for SQL Server.;Microsoft Corporation; Microsoft SQL Server; © Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="Consumes data from SQL Server, OLE DB, ODBC, or Oracle, using the corresponding .NET Framework data provider. Use a Transact-SQL statement to define the result set. For example, extract data from SQL Server with the .NET Framework data provider for SQL Server."
+              name="ADO NET Source"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifies the SQL statement used by the component to extract data."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT DISTINCT
+    cl.ClienteId,
+    cl.TipoCliente,
+    cl.PersonaId,
+    cl.OrganizacionId,
+    CASE 
+        WHEN cl.PersonaId IS NOT NULL 
+        THEN p.Nombres + ' ' + p.Apellidos
+        ELSE o.NombreComercial
+    END AS NombreCompleto,
+    CASE 
+        WHEN cl.PersonaId IS NOT NULL 
+        THEN p.Genero
+        ELSE 'EMPRESA'
+    END AS Genero,
+    CASE 
+        WHEN cl.PersonaId IS NOT NULL 
+        THEN pa_persona.Nombre
+        ELSE pa_org.Nombre
+    END AS NacionalidadPais
+FROM BnacoDB2.nucleo.Cliente cl
+INNER JOIN BnacoDB2.nucleo.TitularCuenta tc ON cl.ClienteId = tc.ClienteId
+INNER JOIN BnacoDB2.depositos.CuentaDeposito cd ON tc.CuentaId = cd.CuentaId
+LEFT JOIN BnacoDB2.nucleo.Persona p ON cl.PersonaId = p.PersonaId
+LEFT JOIN BnacoDB2.nucleo.Organizacion o ON cl.OrganizacionId = o.OrganizacionId
+LEFT JOIN BnacoDB2.referencial.Pais pa_persona ON p.NacionalidadPaisId = pa_persona.PaisId
+LEFT JOIN BnacoDB2.referencial.Pais pa_org ON o.PaisId = pa_org.PaisId
+WHERE NOT EXISTS (
+    SELECT 1 
+    FROM DepositosDW.dw.DIM_CLIENTE d
+    WHERE d.ClienteId = cl.ClienteId
+);</property>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">30</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether to allow non-string external columns to be implicitly converted to strings at the output columns."
+                  name="AllowImplicitStringConversion">true</property>
+                <property
+                  dataType="System.String"
+                  description="The Source database table name."
+                  expressionType="Notify"
+                  name="TableOrViewName"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specify the mode to retrieve external column information"
+                  name="AccessMode"
+                  typeConverter="Microsoft.SqlServer.Dts.Pipeline.DataReaderSourceAdapter+EnumToStringConverter">2</property>
+                <property
+                  dataType="System.String"
+                  name="UserComponentTypeName">Microsoft.DataReaderSourceAdapter</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DIM_CLIENTE\ADO NET Source.Connections[IDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.BnacoDB2]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.BnacoDB2]"
+                  description="Managed connection manager"
+                  name="IDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output]"
+                  name="ADO NET Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[ClienteId]"
+                      dataType="i8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[ClienteId]"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[ClienteId]"
+                      name="ClienteId"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[TipoCliente]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[TipoCliente]"
+                      length="16"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[TipoCliente]"
+                      name="TipoCliente"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[PersonaId]"
+                      dataType="i8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[PersonaId]"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[PersonaId]"
+                      name="PersonaId"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[OrganizacionId]"
+                      dataType="i8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[OrganizacionId]"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[OrganizacionId]"
+                      name="OrganizacionId"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[NombreCompleto]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[NombreCompleto]"
+                      length="201"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[NombreCompleto]"
+                      name="NombreCompleto"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[Genero]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[Genero]"
+                      length="7"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[Genero]"
+                      name="Genero"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[NacionalidadPais]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[NacionalidadPais]"
+                      length="128"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].Columns[NacionalidadPais]"
+                      name="NacionalidadPais"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[ClienteId]"
+                      dataType="i8"
+                      name="ClienteId" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[TipoCliente]"
+                      dataType="wstr"
+                      length="16"
+                      name="TipoCliente" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[PersonaId]"
+                      dataType="i8"
+                      name="PersonaId" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[OrganizacionId]"
+                      dataType="i8"
+                      name="OrganizacionId" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[NombreCompleto]"
+                      dataType="wstr"
+                      length="201"
+                      name="NombreCompleto" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[Genero]"
+                      dataType="wstr"
+                      length="7"
+                      name="Genero" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[NacionalidadPais]"
+                      dataType="wstr"
+                      length="128"
+                      name="NacionalidadPais" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output]"
+                  isErrorOut="true"
+                  name="ADO NET Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ClienteId]"
+                      dataType="i8"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ClienteId]"
+                      name="ClienteId" />
+                    <outputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[TipoCliente]"
+                      dataType="wstr"
+                      length="16"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[TipoCliente]"
+                      name="TipoCliente" />
+                    <outputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[PersonaId]"
+                      dataType="i8"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[PersonaId]"
+                      name="PersonaId" />
+                    <outputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[OrganizacionId]"
+                      dataType="i8"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[OrganizacionId]"
+                      name="OrganizacionId" />
+                    <outputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[NombreCompleto]"
+                      dataType="wstr"
+                      length="201"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[NombreCompleto]"
+                      name="NombreCompleto" />
+                    <outputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[Genero]"
+                      dataType="wstr"
+                      length="7"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[Genero]"
+                      name="Genero" />
+                    <outputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[NacionalidadPais]"
+                      dataType="wstr"
+                      length="128"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[NacionalidadPais]"
+                      name="NacionalidadPais" />
+                    <outputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\DIM_CLIENTE.Paths[ADO NET Source Output]"
+              endId="Package\DIM_CLIENTE\ADO NET Destination.Inputs[ADO NET Destination Input]"
+              name="ADO NET Source Output"
+              startId="Package\DIM_CLIENTE\ADO NET Source.Outputs[ADO NET Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\DIM_MONEDA"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{94430016-A655-4CDE-8457-BD3DAEC56764}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="DIM_MONEDA"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\DIM_MONEDA\ADO NET Destination"
+              componentClassID="Microsoft.ManagedComponentHost"
+              contactInfo="Loads data into an ADO.NET-compliant database that uses a database table or view. Load data into a new or existing table. For example, use an ADO.NET provider for ODBC to load data into an ODBC destination.;Microsoft Corporation; Microsoft SQL Server; © Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;2"
+              description="Loads data into an ADO.NET-compliant database that uses a database table or view. Load data into a new or existing table. For example, use an ADO.NET provider for ODBC to load data into an ODBC destination."
+              name="ADO NET Destination"
+              usesDispositions="true"
+              version="2">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="The Destination database table name."
+                  expressionType="Notify"
+                  name="TableOrViewName"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">[dw].[DIM_MONEDA]</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specify the number of rows per batch. The default is 0 which uses the same size as SSIS internal buffer. "
+                  expressionType="Notify"
+                  name="BatchSize">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out. A value of 0 indicates infinite time-out. "
+                  expressionType="Notify"
+                  name="CommandTimeout">30</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether to use the SqlBulkCopy interface to improve the performance of bulk insert operations. Only certain providers support this interface."
+                  expressionType="Notify"
+                  name="UseBulkInsertWhenPossible">true</property>
+                <property
+                  dataType="System.String"
+                  name="UserComponentTypeName">Microsoft.ADONETDestination</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DIM_MONEDA\ADO NET Destination.Connections[IDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.DepositosDW]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.DepositosDW]"
+                  description="Managed connection manager"
+                  name="IDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DIM_MONEDA\ADO NET Destination.Inputs[ADO NET Destination Input]"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="ADO NET Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DIM_MONEDA\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[MonedaId]"
+                      cachedDataType="i8"
+                      cachedName="MonedaId"
+                      externalMetadataColumnId="Package\DIM_MONEDA\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[MonedaId]"
+                      lineageId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Output].Columns[MonedaId]" />
+                    <inputColumn
+                      refId="Package\DIM_MONEDA\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[CodigoMoneda]"
+                      cachedDataType="wstr"
+                      cachedLength="3"
+                      cachedName="CodigoMoneda"
+                      externalMetadataColumnId="Package\DIM_MONEDA\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CodigoMoneda]"
+                      lineageId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Output].Columns[CodigoMoneda]" />
+                    <inputColumn
+                      refId="Package\DIM_MONEDA\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[NombreMoneda]"
+                      cachedDataType="wstr"
+                      cachedLength="64"
+                      cachedName="NombreMoneda"
+                      externalMetadataColumnId="Package\DIM_MONEDA\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[NombreMoneda]"
+                      lineageId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Output].Columns[NombreMoneda]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DIM_MONEDA\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[MonedaKey]"
+                      dataType="i4"
+                      name="MonedaKey" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_MONEDA\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[MonedaId]"
+                      dataType="i8"
+                      name="MonedaId" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_MONEDA\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CodigoMoneda]"
+                      dataType="wstr"
+                      length="3"
+                      name="CodigoMoneda" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_MONEDA\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[NombreMoneda]"
+                      dataType="wstr"
+                      length="64"
+                      name="NombreMoneda" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DIM_MONEDA\ADO NET Destination.Outputs[ADO NET Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="ADO NET Destination Error Output"
+                  synchronousInputId="Package\DIM_MONEDA\ADO NET Destination.Inputs[ADO NET Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_MONEDA\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DIM_MONEDA\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DIM_MONEDA\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DIM_MONEDA\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DIM_MONEDA\ADO NET Source"
+              componentClassID="Microsoft.ManagedComponentHost"
+              contactInfo="Consumes data from SQL Server, OLE DB, ODBC, or Oracle, using the corresponding .NET Framework data provider. Use a Transact-SQL statement to define the result set. For example, extract data from SQL Server with the .NET Framework data provider for SQL Server.;Microsoft Corporation; Microsoft SQL Server; © Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="Consumes data from SQL Server, OLE DB, ODBC, or Oracle, using the corresponding .NET Framework data provider. Use a Transact-SQL statement to define the result set. For example, extract data from SQL Server with the .NET Framework data provider for SQL Server."
+              name="ADO NET Source"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifies the SQL statement used by the component to extract data."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT DISTINCT
+    m.MonedaId,
+    m.Codigo AS CodigoMoneda,
+    m.Nombre AS NombreMoneda
+FROM BnacoDB2.referencial.Moneda m
+WHERE m.Estado = 1
+  AND m.MonedaId IN (1, 17)  -- 1=USD, 17=BOB
+  AND NOT EXISTS (
+      SELECT 1 
+      FROM DepositosDW.dw.DIM_MONEDA d
+      WHERE d.MonedaId = m.MonedaId
+  );</property>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">30</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether to allow non-string external columns to be implicitly converted to strings at the output columns."
+                  name="AllowImplicitStringConversion">true</property>
+                <property
+                  dataType="System.String"
+                  description="The Source database table name."
+                  expressionType="Notify"
+                  name="TableOrViewName"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specify the mode to retrieve external column information"
+                  name="AccessMode"
+                  typeConverter="Microsoft.SqlServer.Dts.Pipeline.DataReaderSourceAdapter+EnumToStringConverter">2</property>
+                <property
+                  dataType="System.String"
+                  name="UserComponentTypeName">Microsoft.DataReaderSourceAdapter</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DIM_MONEDA\ADO NET Source.Connections[IDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.BnacoDB2]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.BnacoDB2]"
+                  description="Managed connection manager"
+                  name="IDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Output]"
+                  name="ADO NET Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Output].Columns[MonedaId]"
+                      dataType="i8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[MonedaId]"
+                      lineageId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Output].Columns[MonedaId]"
+                      name="MonedaId"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Output].Columns[CodigoMoneda]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[CodigoMoneda]"
+                      length="3"
+                      lineageId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Output].Columns[CodigoMoneda]"
+                      name="CodigoMoneda"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Output].Columns[NombreMoneda]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[NombreMoneda]"
+                      length="64"
+                      lineageId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Output].Columns[NombreMoneda]"
+                      name="NombreMoneda"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[MonedaId]"
+                      dataType="i8"
+                      name="MonedaId" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[CodigoMoneda]"
+                      dataType="wstr"
+                      length="3"
+                      name="CodigoMoneda" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[NombreMoneda]"
+                      dataType="wstr"
+                      length="64"
+                      name="NombreMoneda" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Error Output]"
+                  isErrorOut="true"
+                  name="ADO NET Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[MonedaId]"
+                      dataType="i8"
+                      lineageId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[MonedaId]"
+                      name="MonedaId" />
+                    <outputColumn
+                      refId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[CodigoMoneda]"
+                      dataType="wstr"
+                      length="3"
+                      lineageId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[CodigoMoneda]"
+                      name="CodigoMoneda" />
+                    <outputColumn
+                      refId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[NombreMoneda]"
+                      dataType="wstr"
+                      length="64"
+                      lineageId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[NombreMoneda]"
+                      name="NombreMoneda" />
+                    <outputColumn
+                      refId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\DIM_MONEDA.Paths[ADO NET Source Output]"
+              endId="Package\DIM_MONEDA\ADO NET Destination.Inputs[ADO NET Destination Input]"
+              name="ADO NET Source Output"
+              startId="Package\DIM_MONEDA\ADO NET Source.Outputs[ADO NET Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\DIM_PRODUCTO"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{06BFFE63-189A-42E1-A3DC-A0BCCC55E0E2}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="DIM_PRODUCTO"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\DIM_PRODUCTO\ADO NET Destination"
+              componentClassID="Microsoft.ManagedComponentHost"
+              contactInfo="Loads data into an ADO.NET-compliant database that uses a database table or view. Load data into a new or existing table. For example, use an ADO.NET provider for ODBC to load data into an ODBC destination.;Microsoft Corporation; Microsoft SQL Server; © Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;2"
+              description="Loads data into an ADO.NET-compliant database that uses a database table or view. Load data into a new or existing table. For example, use an ADO.NET provider for ODBC to load data into an ODBC destination."
+              name="ADO NET Destination"
+              usesDispositions="true"
+              version="2">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="The Destination database table name."
+                  expressionType="Notify"
+                  name="TableOrViewName"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">[dw].[DIM_PRODUCTO]</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specify the number of rows per batch. The default is 0 which uses the same size as SSIS internal buffer. "
+                  expressionType="Notify"
+                  name="BatchSize">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out. A value of 0 indicates infinite time-out. "
+                  expressionType="Notify"
+                  name="CommandTimeout">30</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether to use the SqlBulkCopy interface to improve the performance of bulk insert operations. Only certain providers support this interface."
+                  expressionType="Notify"
+                  name="UseBulkInsertWhenPossible">true</property>
+                <property
+                  dataType="System.String"
+                  name="UserComponentTypeName">Microsoft.ADONETDestination</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DIM_PRODUCTO\ADO NET Destination.Connections[IDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.DepositosDW]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.DepositosDW]"
+                  description="Managed connection manager"
+                  name="IDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input]"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="ADO NET Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[ProductoId]"
+                      cachedDataType="i8"
+                      cachedName="ProductoId"
+                      externalMetadataColumnId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[ProductoId]"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].Columns[ProductoId]" />
+                    <inputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[CodigoProducto]"
+                      cachedDataType="wstr"
+                      cachedLength="32"
+                      cachedName="CodigoProducto"
+                      externalMetadataColumnId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CodigoProducto]"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].Columns[CodigoProducto]" />
+                    <inputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[NombreProducto]"
+                      cachedDataType="wstr"
+                      cachedLength="128"
+                      cachedName="NombreProducto"
+                      externalMetadataColumnId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[NombreProducto]"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].Columns[NombreProducto]" />
+                    <inputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[CategoriaProducto]"
+                      cachedDataType="wstr"
+                      cachedLength="32"
+                      cachedName="CategoriaProducto"
+                      externalMetadataColumnId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CategoriaProducto]"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].Columns[CategoriaProducto]" />
+                    <inputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[TipoProducto]"
+                      cachedDataType="wstr"
+                      cachedLength="8"
+                      cachedName="TipoProducto"
+                      externalMetadataColumnId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[TipoProducto]"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].Columns[TipoProducto]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[ProductoKey]"
+                      dataType="i4"
+                      name="ProductoKey" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[ProductoId]"
+                      dataType="i8"
+                      name="ProductoId" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CodigoProducto]"
+                      dataType="wstr"
+                      length="32"
+                      name="CodigoProducto" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[NombreProducto]"
+                      dataType="wstr"
+                      length="128"
+                      name="NombreProducto" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CategoriaProducto]"
+                      dataType="wstr"
+                      length="32"
+                      name="CategoriaProducto" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[TipoProducto]"
+                      dataType="wstr"
+                      length="32"
+                      name="TipoProducto" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DIM_PRODUCTO\ADO NET Destination.Outputs[ADO NET Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="ADO NET Destination Error Output"
+                  synchronousInputId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DIM_PRODUCTO\ADO NET Source"
+              componentClassID="Microsoft.ManagedComponentHost"
+              contactInfo="Consumes data from SQL Server, OLE DB, ODBC, or Oracle, using the corresponding .NET Framework data provider. Use a Transact-SQL statement to define the result set. For example, extract data from SQL Server with the .NET Framework data provider for SQL Server.;Microsoft Corporation; Microsoft SQL Server; © Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="Consumes data from SQL Server, OLE DB, ODBC, or Oracle, using the corresponding .NET Framework data provider. Use a Transact-SQL statement to define the result set. For example, extract data from SQL Server with the .NET Framework data provider for SQL Server."
+              name="ADO NET Source"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifies the SQL statement used by the component to extract data."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT DISTINCT
+    p.ProductoId,
+    p.Codigo AS CodigoProducto,
+    p.Nombre AS NombreProducto,
+    p.Categoria AS CategoriaProducto,
+    'DEPOSITO' AS TipoProducto
+FROM BnacoDB2.depositos.ProductoDeposito pd
+INNER JOIN BnacoDB2.nucleo.Producto p ON pd.ProductoId = p.ProductoId
+WHERE pd.Estado = 1
+  AND NOT EXISTS (
+      SELECT 1 
+      FROM DepositosDW.dw.DIM_PRODUCTO d
+      WHERE d.ProductoId = p.ProductoId
+  );</property>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">30</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether to allow non-string external columns to be implicitly converted to strings at the output columns."
+                  name="AllowImplicitStringConversion">true</property>
+                <property
+                  dataType="System.String"
+                  description="The Source database table name."
+                  expressionType="Notify"
+                  name="TableOrViewName"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specify the mode to retrieve external column information"
+                  name="AccessMode"
+                  typeConverter="Microsoft.SqlServer.Dts.Pipeline.DataReaderSourceAdapter+EnumToStringConverter">2</property>
+                <property
+                  dataType="System.String"
+                  name="UserComponentTypeName">Microsoft.DataReaderSourceAdapter</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DIM_PRODUCTO\ADO NET Source.Connections[IDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.BnacoDB2]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.BnacoDB2]"
+                  description="Managed connection manager"
+                  name="IDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output]"
+                  name="ADO NET Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].Columns[ProductoId]"
+                      dataType="i8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[ProductoId]"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].Columns[ProductoId]"
+                      name="ProductoId"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].Columns[CodigoProducto]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[CodigoProducto]"
+                      length="32"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].Columns[CodigoProducto]"
+                      name="CodigoProducto"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].Columns[NombreProducto]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[NombreProducto]"
+                      length="128"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].Columns[NombreProducto]"
+                      name="NombreProducto"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].Columns[CategoriaProducto]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[CategoriaProducto]"
+                      length="32"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].Columns[CategoriaProducto]"
+                      name="CategoriaProducto"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].Columns[TipoProducto]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[TipoProducto]"
+                      length="8"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].Columns[TipoProducto]"
+                      name="TipoProducto"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[ProductoId]"
+                      dataType="i8"
+                      name="ProductoId" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[CodigoProducto]"
+                      dataType="wstr"
+                      length="32"
+                      name="CodigoProducto" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[NombreProducto]"
+                      dataType="wstr"
+                      length="128"
+                      name="NombreProducto" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[CategoriaProducto]"
+                      dataType="wstr"
+                      length="32"
+                      name="CategoriaProducto" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[TipoProducto]"
+                      dataType="wstr"
+                      length="8"
+                      name="TipoProducto" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Error Output]"
+                  isErrorOut="true"
+                  name="ADO NET Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ProductoId]"
+                      dataType="i8"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ProductoId]"
+                      name="ProductoId" />
+                    <outputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[CodigoProducto]"
+                      dataType="wstr"
+                      length="32"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[CodigoProducto]"
+                      name="CodigoProducto" />
+                    <outputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[NombreProducto]"
+                      dataType="wstr"
+                      length="128"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[NombreProducto]"
+                      name="NombreProducto" />
+                    <outputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[CategoriaProducto]"
+                      dataType="wstr"
+                      length="32"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[CategoriaProducto]"
+                      name="CategoriaProducto" />
+                    <outputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[TipoProducto]"
+                      dataType="wstr"
+                      length="8"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[TipoProducto]"
+                      name="TipoProducto" />
+                    <outputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\DIM_PRODUCTO.Paths[ADO NET Source Output]"
+              endId="Package\DIM_PRODUCTO\ADO NET Destination.Inputs[ADO NET Destination Input]"
+              name="ADO NET Source Output"
+              startId="Package\DIM_PRODUCTO\ADO NET Source.Outputs[ADO NET Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\DIM_SUCURSAL"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{F94B5815-D476-483E-B449-D2FC024AC0D1}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="DIM_SUCURSAL"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\DIM_SUCURSAL\ADO NET Destination"
+              componentClassID="Microsoft.ManagedComponentHost"
+              contactInfo="Loads data into an ADO.NET-compliant database that uses a database table or view. Load data into a new or existing table. For example, use an ADO.NET provider for ODBC to load data into an ODBC destination.;Microsoft Corporation; Microsoft SQL Server; © Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;2"
+              description="Loads data into an ADO.NET-compliant database that uses a database table or view. Load data into a new or existing table. For example, use an ADO.NET provider for ODBC to load data into an ODBC destination."
+              name="ADO NET Destination"
+              usesDispositions="true"
+              version="2">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="The Destination database table name."
+                  expressionType="Notify"
+                  name="TableOrViewName"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">[dw].[DIM_SUCURSAL]</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specify the number of rows per batch. The default is 0 which uses the same size as SSIS internal buffer. "
+                  expressionType="Notify"
+                  name="BatchSize">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out. A value of 0 indicates infinite time-out. "
+                  expressionType="Notify"
+                  name="CommandTimeout">30</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether to use the SqlBulkCopy interface to improve the performance of bulk insert operations. Only certain providers support this interface."
+                  expressionType="Notify"
+                  name="UseBulkInsertWhenPossible">true</property>
+                <property
+                  dataType="System.String"
+                  name="UserComponentTypeName">Microsoft.ADONETDestination</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DIM_SUCURSAL\ADO NET Destination.Connections[IDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.DepositosDW]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.DepositosDW]"
+                  description="Managed connection manager"
+                  name="IDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input]"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="ADO NET Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[SucursalId]"
+                      cachedDataType="i8"
+                      cachedName="SucursalId"
+                      externalMetadataColumnId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[SucursalId]"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[SucursalId]" />
+                    <inputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[NombreSucursal]"
+                      cachedDataType="wstr"
+                      cachedLength="128"
+                      cachedName="NombreSucursal"
+                      externalMetadataColumnId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[NombreSucursal]"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[NombreSucursal]" />
+                    <inputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[CiudadId]"
+                      cachedDataType="i8"
+                      cachedName="CiudadId"
+                      externalMetadataColumnId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CiudadId]"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[CiudadId]" />
+                    <inputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[CiudadNombre]"
+                      cachedDataType="wstr"
+                      cachedLength="128"
+                      cachedName="CiudadNombre"
+                      externalMetadataColumnId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CiudadNombre]"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[CiudadNombre]" />
+                    <inputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[RegionNombre]"
+                      cachedDataType="wstr"
+                      cachedLength="128"
+                      cachedName="RegionNombre"
+                      externalMetadataColumnId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[RegionNombre]"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[RegionNombre]" />
+                    <inputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[PaisNombre]"
+                      cachedDataType="wstr"
+                      cachedLength="128"
+                      cachedName="PaisNombre"
+                      externalMetadataColumnId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[PaisNombre]"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[PaisNombre]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[SucursalKey]"
+                      dataType="i4"
+                      name="SucursalKey" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[SucursalId]"
+                      dataType="i8"
+                      name="SucursalId" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[NombreSucursal]"
+                      dataType="wstr"
+                      length="128"
+                      name="NombreSucursal" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CiudadId]"
+                      dataType="i8"
+                      name="CiudadId" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CiudadNombre]"
+                      dataType="wstr"
+                      length="128"
+                      name="CiudadNombre" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[RegionNombre]"
+                      dataType="wstr"
+                      length="128"
+                      name="RegionNombre" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[PaisNombre]"
+                      dataType="wstr"
+                      length="128"
+                      name="PaisNombre" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DIM_SUCURSAL\ADO NET Destination.Outputs[ADO NET Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="ADO NET Destination Error Output"
+                  synchronousInputId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DIM_SUCURSAL\ADO NET Source"
+              componentClassID="Microsoft.ManagedComponentHost"
+              contactInfo="Consumes data from SQL Server, OLE DB, ODBC, or Oracle, using the corresponding .NET Framework data provider. Use a Transact-SQL statement to define the result set. For example, extract data from SQL Server with the .NET Framework data provider for SQL Server.;Microsoft Corporation; Microsoft SQL Server; © Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="Consumes data from SQL Server, OLE DB, ODBC, or Oracle, using the corresponding .NET Framework data provider. Use a Transact-SQL statement to define the result set. For example, extract data from SQL Server with the .NET Framework data provider for SQL Server."
+              name="ADO NET Source"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifies the SQL statement used by the component to extract data."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT DISTINCT
+    s.SucursalId,
+    s.Nombre AS NombreSucursal,
+    s.CiudadId,
+    c.Nombre AS CiudadNombre,
+    r.Nombre AS RegionNombre,
+    p.Nombre AS PaisNombre
+FROM BnacoDB2.nucleo.Sucursal s
+LEFT JOIN BnacoDB2.referencial.Ciudad c ON s.CiudadId = c.CiudadId
+LEFT JOIN BnacoDB2.referencial.Region r ON c.RegionId = r.RegionId
+LEFT JOIN BnacoDB2.referencial.Pais p ON r.PaisId = p.PaisId
+WHERE NOT EXISTS (
+    SELECT 1 
+    FROM DepositosDW.dw.DIM_SUCURSAL d
+    WHERE d.SucursalId = s.SucursalId
+);</property>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">30</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether to allow non-string external columns to be implicitly converted to strings at the output columns."
+                  name="AllowImplicitStringConversion">true</property>
+                <property
+                  dataType="System.String"
+                  description="The Source database table name."
+                  expressionType="Notify"
+                  name="TableOrViewName"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specify the mode to retrieve external column information"
+                  name="AccessMode"
+                  typeConverter="Microsoft.SqlServer.Dts.Pipeline.DataReaderSourceAdapter+EnumToStringConverter">2</property>
+                <property
+                  dataType="System.String"
+                  name="UserComponentTypeName">Microsoft.DataReaderSourceAdapter</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DIM_SUCURSAL\ADO NET Source.Connections[IDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.BnacoDB2]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.BnacoDB2]"
+                  description="Managed connection manager"
+                  name="IDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output]"
+                  name="ADO NET Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[SucursalId]"
+                      dataType="i8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[SucursalId]"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[SucursalId]"
+                      name="SucursalId"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[NombreSucursal]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[NombreSucursal]"
+                      length="128"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[NombreSucursal]"
+                      name="NombreSucursal"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[CiudadId]"
+                      dataType="i8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[CiudadId]"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[CiudadId]"
+                      name="CiudadId"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[CiudadNombre]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[CiudadNombre]"
+                      length="128"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[CiudadNombre]"
+                      name="CiudadNombre"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[RegionNombre]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[RegionNombre]"
+                      length="128"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[RegionNombre]"
+                      name="RegionNombre"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[PaisNombre]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[PaisNombre]"
+                      length="128"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].Columns[PaisNombre]"
+                      name="PaisNombre"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[SucursalId]"
+                      dataType="i8"
+                      name="SucursalId" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[NombreSucursal]"
+                      dataType="wstr"
+                      length="128"
+                      name="NombreSucursal" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[CiudadId]"
+                      dataType="i8"
+                      name="CiudadId" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[CiudadNombre]"
+                      dataType="wstr"
+                      length="128"
+                      name="CiudadNombre" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[RegionNombre]"
+                      dataType="wstr"
+                      length="128"
+                      name="RegionNombre" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[PaisNombre]"
+                      dataType="wstr"
+                      length="128"
+                      name="PaisNombre" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Error Output]"
+                  isErrorOut="true"
+                  name="ADO NET Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[SucursalId]"
+                      dataType="i8"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[SucursalId]"
+                      name="SucursalId" />
+                    <outputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[NombreSucursal]"
+                      dataType="wstr"
+                      length="128"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[NombreSucursal]"
+                      name="NombreSucursal" />
+                    <outputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[CiudadId]"
+                      dataType="i8"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[CiudadId]"
+                      name="CiudadId" />
+                    <outputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[CiudadNombre]"
+                      dataType="wstr"
+                      length="128"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[CiudadNombre]"
+                      name="CiudadNombre" />
+                    <outputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[RegionNombre]"
+                      dataType="wstr"
+                      length="128"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[RegionNombre]"
+                      name="RegionNombre" />
+                    <outputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[PaisNombre]"
+                      dataType="wstr"
+                      length="128"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[PaisNombre]"
+                      name="PaisNombre" />
+                    <outputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\DIM_SUCURSAL.Paths[ADO NET Source Output]"
+              endId="Package\DIM_SUCURSAL\ADO NET Destination.Inputs[ADO NET Destination Input]"
+              name="ADO NET Source Output"
+              startId="Package\DIM_SUCURSAL\ADO NET Source.Outputs[ADO NET Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\FACT_DEPOSITOS"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{44219056-506F-4CAB-B879-B946C63262DB}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="FACT_DEPOSITOS"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\FACT_DEPOSITOS\ADO NET Destination"
+              componentClassID="Microsoft.ManagedComponentHost"
+              contactInfo="Loads data into an ADO.NET-compliant database that uses a database table or view. Load data into a new or existing table. For example, use an ADO.NET provider for ODBC to load data into an ODBC destination.;Microsoft Corporation; Microsoft SQL Server; © Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;2"
+              description="Loads data into an ADO.NET-compliant database that uses a database table or view. Load data into a new or existing table. For example, use an ADO.NET provider for ODBC to load data into an ODBC destination."
+              name="ADO NET Destination"
+              usesDispositions="true"
+              version="2">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="The Destination database table name."
+                  expressionType="Notify"
+                  name="TableOrViewName"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">[dw].[FACT_DEPOSITOS]</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specify the number of rows per batch. The default is 0 which uses the same size as SSIS internal buffer. "
+                  expressionType="Notify"
+                  name="BatchSize">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out. A value of 0 indicates infinite time-out. "
+                  expressionType="Notify"
+                  name="CommandTimeout">30</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether to use the SqlBulkCopy interface to improve the performance of bulk insert operations. Only certain providers support this interface."
+                  expressionType="Notify"
+                  name="UseBulkInsertWhenPossible">true</property>
+                <property
+                  dataType="System.String"
+                  name="UserComponentTypeName">Microsoft.ADONETDestination</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\FACT_DEPOSITOS\ADO NET Destination.Connections[IDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.DepositosDW]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.DepositosDW]"
+                  description="Managed connection manager"
+                  name="IDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input]"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="ADO NET Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[TransaccionDepositoId]"
+                      cachedDataType="i8"
+                      cachedName="TransaccionDepositoId"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[TransaccionDepositoId]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[TransaccionDepositoId]" />
+                    <inputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[DepositCuentaId]"
+                      cachedDataType="i8"
+                      cachedName="DepositCuentaId"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[DepositCuentaId]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[DepositCuentaId]" />
+                    <inputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[CuentaId]"
+                      cachedDataType="i8"
+                      cachedName="CuentaId"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CuentaId]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[CuentaId]" />
+                    <inputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[FechaDeposito]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="FechaDeposito"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[FechaDeposito]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[FechaDeposito]" />
+                    <inputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[TiempoKey]"
+                      cachedDataType="i4"
+                      cachedName="TiempoKey"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[TiempoKey]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[TiempoKey]" />
+                    <inputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[ClienteKey]"
+                      cachedDataType="i4"
+                      cachedName="ClienteKey"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[ClienteKey]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[ClienteKey]" />
+                    <inputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[SucursalKey]"
+                      cachedDataType="i4"
+                      cachedName="SucursalKey"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[SucursalKey]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[SucursalKey]" />
+                    <inputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[MonedaKey]"
+                      cachedDataType="i4"
+                      cachedName="MonedaKey"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[MonedaKey]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[MonedaKey]" />
+                    <inputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[CanalKey]"
+                      cachedDataType="i4"
+                      cachedName="CanalKey"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CanalKey]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[CanalKey]" />
+                    <inputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[ProductoKey]"
+                      cachedDataType="i4"
+                      cachedName="ProductoKey"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[ProductoKey]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[ProductoKey]" />
+                    <inputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[MontoDeposito]"
+                      cachedDataType="numeric"
+                      cachedName="MontoDeposito"
+                      cachedPrecision="18"
+                      cachedScale="4"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[MontoDeposito]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[MontoDeposito]" />
+                    <inputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[DiasDesdeUltimoDeposito]"
+                      cachedDataType="i4"
+                      cachedName="DiasDesdeUltimoDeposito"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[DiasDesdeUltimoDeposito]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[DiasDesdeUltimoDeposito]" />
+                    <inputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].Columns[MontoPromedioCliente]"
+                      cachedDataType="numeric"
+                      cachedName="MontoPromedioCliente"
+                      cachedPrecision="38"
+                      cachedScale="6"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[MontoPromedioCliente]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[MontoPromedioCliente]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[DepositoKey]"
+                      dataType="i4"
+                      name="DepositoKey" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[TransaccionDepositoId]"
+                      dataType="i8"
+                      name="TransaccionDepositoId" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[DepositCuentaId]"
+                      dataType="i8"
+                      name="DepositCuentaId" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CuentaId]"
+                      dataType="i8"
+                      name="CuentaId" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[FechaDeposito]"
+                      dataType="dbTimeStamp"
+                      name="FechaDeposito" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[TiempoKey]"
+                      dataType="i4"
+                      name="TiempoKey" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[ClienteKey]"
+                      dataType="i4"
+                      name="ClienteKey" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[SucursalKey]"
+                      dataType="i4"
+                      name="SucursalKey" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[MonedaKey]"
+                      dataType="i4"
+                      name="MonedaKey" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[CanalKey]"
+                      dataType="i4"
+                      name="CanalKey" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[ProductoKey]"
+                      dataType="i4"
+                      name="ProductoKey" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[MontoDeposito]"
+                      dataType="numeric"
+                      name="MontoDeposito"
+                      precision="19"
+                      scale="4" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[DiasDesdeUltimoDeposito]"
+                      dataType="i4"
+                      name="DiasDesdeUltimoDeposito" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input].ExternalColumns[MontoPromedioCliente]"
+                      dataType="numeric"
+                      name="MontoPromedioCliente"
+                      precision="19"
+                      scale="4" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\FACT_DEPOSITOS\ADO NET Destination.Outputs[ADO NET Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="ADO NET Destination Error Output"
+                  synchronousInputId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Destination.Outputs[ADO NET Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\FACT_DEPOSITOS\ADO NET Source"
+              componentClassID="Microsoft.ManagedComponentHost"
+              contactInfo="Consumes data from SQL Server, OLE DB, ODBC, or Oracle, using the corresponding .NET Framework data provider. Use a Transact-SQL statement to define the result set. For example, extract data from SQL Server with the .NET Framework data provider for SQL Server.;Microsoft Corporation; Microsoft SQL Server; © Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="Consumes data from SQL Server, OLE DB, ODBC, or Oracle, using the corresponding .NET Framework data provider. Use a Transact-SQL statement to define the result set. For example, extract data from SQL Server with the .NET Framework data provider for SQL Server."
+              name="ADO NET Source"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifies the SQL statement used by the component to extract data."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">-- =====================================================================
+-- ETL: FACT_DEPOSITOS
+-- Descripción: Carga de hechos a nivel transacción con indicadores
+-- =====================================================================
+
+
+
+WITH DepositosConIndicadores AS (
+    SELECT 
+        td.TransaccionDepositoId,
+        td.DepositCuentaId,
+        cd.CuentaId,
+        CAST(td.FechaHoraTransaccion AS DATE) AS FechaDeposito,
+        tc.ClienteId,
+        td.SucursalId,
+        td.MonedaId,
+        td.CanalId,
+        c.ProductoId,
+        td.Monto AS MontoDeposito,
+        
+        -- ========== INDICADOR 1: FRECUENCIA (días desde último depósito del cliente) ==========
+        DATEDIFF(DAY, 
+            LAG(td.FechaHoraTransaccion) OVER (
+                PARTITION BY tc.ClienteId 
+                ORDER BY td.FechaHoraTransaccion
+            ),
+            td.FechaHoraTransaccion
+        ) AS DiasDesdeUltimoDeposito,
+        
+        -- ========== INDICADOR 2: MONTO PROMEDIO del cliente ==========
+        AVG(td.Monto) OVER (
+            PARTITION BY tc.ClienteId
+        ) AS MontoPromedioCliente
+        
+    FROM depositos.TransaccionDeposito td
+    INNER JOIN depositos.CuentaDeposito cd 
+        ON td.DepositCuentaId = cd.DepositCuentaId
+    INNER JOIN nucleo.Cuenta c 
+        ON cd.CuentaId = c.CuentaId
+    INNER JOIN nucleo.TitularCuenta tc 
+        ON cd.CuentaId = tc.CuentaId
+        AND tc.Estado = 1
+        AND tc.RolTitular = 'OWNER'
+    WHERE td.Estado = 1
+        AND td.TipoTransaccion IN ('DEPOSITO_EFECTIVO', 'DEPOSITO_CHEQUE')
+        AND td.MonedaId IN (1, 17)
+)
+SELECT 
+    d.TransaccionDepositoId,
+    d.DepositCuentaId,
+    d.CuentaId,
+    d.FechaDeposito,
+    
+    -- ========== DIMENSIONES (Keys) ==========
+    t.TiempoKey,
+    c.ClienteKey,
+    s.SucursalKey,
+    m.MonedaKey,
+    ca.CanalKey,
+    p.ProductoKey,
+    
+    -- ========== MEDIDAS ==========
+    d.MontoDeposito,
+    
+    -- ========== INDICADORES ==========
+    d.DiasDesdeUltimoDeposito,
+    d.MontoPromedioCliente
+
+FROM DepositosConIndicadores d
+INNER JOIN DepositosDW.dw.DIM_TIEMPO t 
+    ON d.FechaDeposito = t.Fecha
+INNER JOIN DepositosDW.dw.DIM_CLIENTE c 
+    ON d.ClienteId = c.ClienteId
+INNER JOIN DepositosDW.dw.DIM_SUCURSAL s 
+    ON d.SucursalId = s.SucursalId
+INNER JOIN DepositosDW.dw.DIM_MONEDA m 
+    ON d.MonedaId = m.MonedaId
+INNER JOIN DepositosDW.dw.DIM_CANAL ca 
+    ON d.CanalId = ca.CanalId
+LEFT JOIN DepositosDW.dw.DIM_PRODUCTO p 
+    ON d.ProductoId = p.ProductoId
+WHERE NOT EXISTS (
+    SELECT 1 
+    FROM DepositosDW.dw.FACT_DEPOSITOS f 
+    WHERE f.TransaccionDepositoId = d.TransaccionDepositoId
+);</property>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">30</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether to allow non-string external columns to be implicitly converted to strings at the output columns."
+                  name="AllowImplicitStringConversion">true</property>
+                <property
+                  dataType="System.String"
+                  description="The Source database table name."
+                  expressionType="Notify"
+                  name="TableOrViewName"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specify the mode to retrieve external column information"
+                  name="AccessMode"
+                  typeConverter="Microsoft.SqlServer.Dts.Pipeline.DataReaderSourceAdapter+EnumToStringConverter">2</property>
+                <property
+                  dataType="System.String"
+                  name="UserComponentTypeName">Microsoft.DataReaderSourceAdapter</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\FACT_DEPOSITOS\ADO NET Source.Connections[IDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.BnacoDB2]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.BnacoDB2]"
+                  description="Managed connection manager"
+                  name="IDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output]"
+                  name="ADO NET Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[TransaccionDepositoId]"
+                      dataType="i8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[TransaccionDepositoId]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[TransaccionDepositoId]"
+                      name="TransaccionDepositoId"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[DepositCuentaId]"
+                      dataType="i8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[DepositCuentaId]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[DepositCuentaId]"
+                      name="DepositCuentaId"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[CuentaId]"
+                      dataType="i8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[CuentaId]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[CuentaId]"
+                      name="CuentaId"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[FechaDeposito]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[FechaDeposito]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[FechaDeposito]"
+                      name="FechaDeposito"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[TiempoKey]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[TiempoKey]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[TiempoKey]"
+                      name="TiempoKey"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[ClienteKey]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[ClienteKey]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[ClienteKey]"
+                      name="ClienteKey"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[SucursalKey]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[SucursalKey]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[SucursalKey]"
+                      name="SucursalKey"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[MonedaKey]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[MonedaKey]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[MonedaKey]"
+                      name="MonedaKey"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[CanalKey]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[CanalKey]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[CanalKey]"
+                      name="CanalKey"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[ProductoKey]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[ProductoKey]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[ProductoKey]"
+                      name="ProductoKey"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[MontoDeposito]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[MontoDeposito]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[MontoDeposito]"
+                      name="MontoDeposito"
+                      precision="18"
+                      scale="4"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[DiasDesdeUltimoDeposito]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[DiasDesdeUltimoDeposito]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[DiasDesdeUltimoDeposito]"
+                      name="DiasDesdeUltimoDeposito"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[MontoPromedioCliente]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[MontoPromedioCliente]"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].Columns[MontoPromedioCliente]"
+                      name="MontoPromedioCliente"
+                      precision="38"
+                      scale="6"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[TransaccionDepositoId]"
+                      dataType="i8"
+                      name="TransaccionDepositoId" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[DepositCuentaId]"
+                      dataType="i8"
+                      name="DepositCuentaId" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[CuentaId]"
+                      dataType="i8"
+                      name="CuentaId" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[FechaDeposito]"
+                      dataType="dbTimeStamp"
+                      name="FechaDeposito" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[TiempoKey]"
+                      dataType="i4"
+                      name="TiempoKey" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[ClienteKey]"
+                      dataType="i4"
+                      name="ClienteKey" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[SucursalKey]"
+                      dataType="i4"
+                      name="SucursalKey" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[MonedaKey]"
+                      dataType="i4"
+                      name="MonedaKey" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[CanalKey]"
+                      dataType="i4"
+                      name="CanalKey" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[ProductoKey]"
+                      dataType="i4"
+                      name="ProductoKey" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[MontoDeposito]"
+                      dataType="numeric"
+                      name="MontoDeposito"
+                      precision="18"
+                      scale="4" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[DiasDesdeUltimoDeposito]"
+                      dataType="i4"
+                      name="DiasDesdeUltimoDeposito" />
+                    <externalMetadataColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output].ExternalColumns[MontoPromedioCliente]"
+                      dataType="numeric"
+                      name="MontoPromedioCliente"
+                      precision="38"
+                      scale="6" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output]"
+                  isErrorOut="true"
+                  name="ADO NET Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[TransaccionDepositoId]"
+                      dataType="i8"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[TransaccionDepositoId]"
+                      name="TransaccionDepositoId" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[DepositCuentaId]"
+                      dataType="i8"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[DepositCuentaId]"
+                      name="DepositCuentaId" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[CuentaId]"
+                      dataType="i8"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[CuentaId]"
+                      name="CuentaId" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[FechaDeposito]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[FechaDeposito]"
+                      name="FechaDeposito" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[TiempoKey]"
+                      dataType="i4"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[TiempoKey]"
+                      name="TiempoKey" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ClienteKey]"
+                      dataType="i4"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ClienteKey]"
+                      name="ClienteKey" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[SucursalKey]"
+                      dataType="i4"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[SucursalKey]"
+                      name="SucursalKey" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[MonedaKey]"
+                      dataType="i4"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[MonedaKey]"
+                      name="MonedaKey" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[CanalKey]"
+                      dataType="i4"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[CanalKey]"
+                      name="CanalKey" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ProductoKey]"
+                      dataType="i4"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ProductoKey]"
+                      name="ProductoKey" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[MontoDeposito]"
+                      dataType="numeric"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[MontoDeposito]"
+                      name="MontoDeposito"
+                      precision="18"
+                      scale="4" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[DiasDesdeUltimoDeposito]"
+                      dataType="i4"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[DiasDesdeUltimoDeposito]"
+                      name="DiasDesdeUltimoDeposito" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[MontoPromedioCliente]"
+                      dataType="numeric"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[MontoPromedioCliente]"
+                      name="MontoPromedioCliente"
+                      precision="38"
+                      scale="6" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\FACT_DEPOSITOS.Paths[ADO NET Source Output]"
+              endId="Package\FACT_DEPOSITOS\ADO NET Destination.Inputs[ADO NET Destination Input]"
+              name="ADO NET Source Output"
+              startId="Package\FACT_DEPOSITOS\ADO NET Source.Outputs[ADO NET Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint]"
+      DTS:CreationName=""
+      DTS:DTSID="{B0B5AD4D-E0C4-4F3A-B993-9EF65D2A4E32}"
+      DTS:From="Package\DIM_CLIENTE"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint"
+      DTS:To="Package\DIM_PRODUCTO" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 1]"
+      DTS:CreationName=""
+      DTS:DTSID="{212E73E4-A308-4973-B8AC-B3871A6A6CBC}"
+      DTS:From="Package\DIM_PRODUCTO"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 1"
+      DTS:To="Package\DIM_SUCURSAL" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 2]"
+      DTS:CreationName=""
+      DTS:DTSID="{1598E918-610A-4004-9DCA-5798F115E0FA}"
+      DTS:From="Package\DIM_SUCURSAL"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 2"
+      DTS:To="Package\DIM_MONEDA" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 3]"
+      DTS:CreationName=""
+      DTS:DTSID="{17F6A403-F655-40E6-B0AD-6E77681D3DEF}"
+      DTS:From="Package\DIM_MONEDA"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 3"
+      DTS:To="Package\FACT_DEPOSITOS" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 4]"
+      DTS:CreationName=""
+      DTS:DTSID="{3CF78002-47E6-464F-B333-7A25E7F0FCD1}"
+      DTS:From="Package\DIM_CANAL"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 4"
+      DTS:To="Package\DIM_CLIENTE" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="144.8,41.6"
+          Id="Package\DIM_CLIENTE"
+          TopLeft="225.000000478966,123.882352832589" />
+        <NodeLayout
+          Size="146.4,41.6"
+          Id="Package\DIM_MONEDA"
+          TopLeft="219.285714752516,387.705882013102" />
+        <NodeLayout
+          Size="158.4,41.6"
+          Id="Package\DIM_PRODUCTO"
+          TopLeft="214.285714741872,211.05882334441" />
+        <NodeLayout
+          Size="154.4,41.6"
+          Id="Package\DIM_SUCURSAL"
+          TopLeft="217.857143320904,302.058823264645" />
+        <NodeLayout
+          Size="164.8,41.6"
+          Id="Package\FACT_DEPOSITOS"
+          TopLeft="207.14285758381,471.823528998193" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint]"
+          TopLeft="295.442857610419,165.482352832589">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,45.5764705118217"
+              Start="0,0"
+              End="0,38.0764705118217">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,38.0764705118217" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 1]"
+          TopLeft="294.271429031388,252.65882334441">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,49.399999920235"
+              Start="0,0"
+              End="0,41.899999920235">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,41.899999920235" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 2]"
+          TopLeft="293.77142903671,343.658823264645">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,44.0470587484565"
+              Start="0,0"
+              End="0,36.5470587484565">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,36.5470587484565" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 3]"
+          TopLeft="291.014286168163,429.305882013102">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,42.5176469850912"
+              Start="0,0"
+              End="0,35.0176469850912">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,35.0176469850912" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="135.2,41.6"
+          Id="Package\DIM_CANAL"
+          TopLeft="501.428572495981,34.4117646757191" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 4]"
+          TopLeft="569.028572495981,76.0117646757191">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-271.628572017015,47.8705881568699"
+              Start="0,0"
+              End="-271.628572017015,40.3705881568699">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,19.935294078435" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,19.935294078435"
+                    Point2="0,23.935294078435"
+                    Point3="-4,23.935294078435" />
+                  <mssgle:LineSegment
+                    End="-267.628572017015,23.935294078435" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-267.628572017015,23.935294078435"
+                    Point2="-271.628572017015,23.935294078435"
+                    Point3="-271.628572017015,27.935294078435" />
+                  <mssgle:LineSegment
+                    End="-271.628572017015,40.3705881568699" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\DIM_CLIENTE">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="178.4,41.6"
+          Id="Package\DIM_CLIENTE\ADO NET Destination"
+          TopLeft="685.714287173991,285.99999974931" />
+        <NodeLayout
+          Size="157.6,41.6"
+          Id="Package\DIM_CLIENTE\ADO NET Source"
+          TopLeft="352.857143608283,288.294117394358" />
+        <EdgeLayout
+          Id="Package\DIM_CLIENTE.Paths[ADO NET Source Output]"
+          TopLeft="510.457143608283,307.947058571834">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="175.257143565708,0"
+              Start="0,0"
+              End="167.757143565708,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="167.757143565708,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\DIM_CLIENTE\ADO NET Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DIM_CLIENTE\ADO NET Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\DIM_MONEDA">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="157.6,41.6"
+          Id="Package\DIM_MONEDA\ADO NET Source"
+          TopLeft="249.99999627471,282.999995782971" />
+        <NodeLayout
+          Size="178.4,41.6"
+          Id="Package\DIM_MONEDA\ADO NET Destination"
+          TopLeft="294.999995604158,520.999992236495" />
+        <EdgeLayout
+          Id="Package\DIM_MONEDA.Paths[ADO NET Source Output]"
+          TopLeft="328.79999627471,324.599995782971">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="55.3999993294477,196.399996453524"
+              Start="0,0"
+              End="55.3999993294477,188.899996453524">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,94.1999982267618" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,94.1999982267618"
+                    Point2="0,98.1999982267618"
+                    Point3="4,98.1999982267618" />
+                  <mssgle:LineSegment
+                    End="51.3999993294477,98.1999982267618" />
+                  <mssgle:CubicBezierSegment
+                    Point1="51.3999993294477,98.1999982267618"
+                    Point2="55.3999993294477,98.1999982267618"
+                    Point3="55.3999993294477,102.199998226762" />
+                  <mssgle:LineSegment
+                    End="55.3999993294477,188.899996453524" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\DIM_MONEDA\ADO NET Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DIM_MONEDA\ADO NET Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\DIM_PRODUCTO">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="157.6,41.6"
+          Id="Package\DIM_PRODUCTO\ADO NET Source"
+          TopLeft="442.999993398786,368.999994501472" />
+        <NodeLayout
+          Size="178.4,41.6"
+          Id="Package\DIM_PRODUCTO\ADO NET Destination"
+          TopLeft="871.999987006188,367.999994516373" />
+        <EdgeLayout
+          Id="Package\DIM_PRODUCTO.Paths[ADO NET Source Output]"
+          TopLeft="600.599993398786,389.299994508922">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="271.399993607402,0"
+              Start="0,0"
+              End="263.899993607402,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="263.899993607402,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\DIM_PRODUCTO\ADO NET Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DIM_PRODUCTO\ADO NET Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\DIM_SUCURSAL">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="157.6,41.6"
+          Id="Package\DIM_SUCURSAL\ADO NET Source"
+          TopLeft="406.999993935228,385.999994248152" />
+        <NodeLayout
+          Size="178.4,41.6"
+          Id="Package\DIM_SUCURSAL\ADO NET Destination"
+          TopLeft="799.999988079071,384.999994263053" />
+        <EdgeLayout
+          Id="Package\DIM_SUCURSAL.Paths[ADO NET Source Output]"
+          TopLeft="564.599993935228,406.299994255602">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="235.399994143844,0"
+              Start="0,0"
+              End="227.899994143844,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="227.899994143844,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\DIM_SUCURSAL\ADO NET Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DIM_SUCURSAL\ADO NET Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\FACT_DEPOSITOS">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="157.6,41.6"
+          Id="Package\FACT_DEPOSITOS\ADO NET Source"
+          TopLeft="563.999991595745,339.999994933605" />
+        <NodeLayout
+          Size="178.4,41.6"
+          Id="Package\FACT_DEPOSITOS\ADO NET Destination"
+          TopLeft="944.999985918403,363.999994575977" />
+        <EdgeLayout
+          Id="Package\FACT_DEPOSITOS.Paths[ADO NET Source Output]"
+          TopLeft="721.599991595745,360.799994933605">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="223.399994322657,23.9999996423721"
+              Start="0,0"
+              End="215.899994322657,23.9999996423721">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="107.699997161329,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="107.699997161329,0"
+                    Point2="111.699997161329,0"
+                    Point3="111.699997161329,4" />
+                  <mssgle:LineSegment
+                    End="111.699997161329,19.9999996423721" />
+                  <mssgle:CubicBezierSegment
+                    Point1="111.699997161329,19.9999996423721"
+                    Point2="111.699997161329,23.9999996423721"
+                    Point3="115.699997161329,23.9999996423721" />
+                  <mssgle:LineSegment
+                    End="215.899994322657,23.9999996423721" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\FACT_DEPOSITOS\ADO NET Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\FACT_DEPOSITOS\ADO NET Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\DIM_CANAL">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="157.6,41.6"
+          Id="Package\DIM_CANAL\ADO NET Source"
+          TopLeft="344.999994859099,196.999997064471" />
+        <NodeLayout
+          Size="178.4,41.6"
+          Id="Package\DIM_CANAL\ADO NET Destination"
+          TopLeft="776.999988421798,211.999996840954" />
+        <EdgeLayout
+          Id="Package\DIM_CANAL.Paths[ADO NET Source Output]"
+          TopLeft="502.599994859099,217.799997064471">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="274.399993562698,14.9999997764826"
+              Start="0,0"
+              End="266.899993562698,14.9999997764826">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="133.199996781349,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="133.199996781349,0"
+                    Point2="137.199996781349,0"
+                    Point3="137.199996781349,4" />
+                  <mssgle:LineSegment
+                    End="137.199996781349,10.9999997764826" />
+                  <mssgle:CubicBezierSegment
+                    Point1="137.199996781349,10.9999997764826"
+                    Point2="137.199996781349,14.9999997764826"
+                    Point3="141.199996781349,14.9999997764826" />
+                  <mssgle:LineSegment
+                    End="266.899993562698,14.9999997764826" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\DIM_CANAL\ADO NET Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DIM_CANAL\ADO NET Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

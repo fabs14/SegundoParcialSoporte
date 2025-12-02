@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTERECLAMOS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D471120-6E47-3034-DFB2-B903DEFCBD36}|PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS.dwproj|C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS\\Reclamos DW3.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{7D471120-6E47-3034-DFB2-B903DEFCBD36}|PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS.dwproj|solutionrelative:PARCIALSOPORTERECLAMOS\\Reclamos DW3.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D471120-6E47-3034-DFB2-B903DEFCBD36}|PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS.dwproj|C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS\\DIM SUCURSAL.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{7D471120-6E47-3034-DFB2-B903DEFCBD36}|PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS.dwproj|solutionrelative:PARCIALSOPORTERECLAMOS\\DIM SUCURSAL.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D471120-6E47-3034-DFB2-B903DEFCBD36}|PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS.dwproj|C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS\\DIM CLIENTE.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{7D471120-6E47-3034-DFB2-B903DEFCBD36}|PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS.dwproj|solutionrelative:PARCIALSOPORTERECLAMOS\\DIM CLIENTE.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D471120-6E47-3034-DFB2-B903DEFCBD36}|PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS.dwproj|C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS\\DIM TIEMPO.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{7D471120-6E47-3034-DFB2-B903DEFCBD36}|PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS.dwproj|solutionrelative:PARCIALSOPORTERECLAMOS\\DIM TIEMPO.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D471120-6E47-3034-DFB2-B903DEFCBD36}|PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS.dwproj|C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS\\Reclamos DW3.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{7D471120-6E47-3034-DFB2-B903DEFCBD36}|PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS.dwproj|solutionrelative:PARCIALSOPORTERECLAMOS\\Reclamos DW3.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DIM SUCURSAL.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS\\DIM SUCURSAL.dim",
+              "RelativeDocumentMoniker": "PARCIALSOPORTERECLAMOS\\DIM SUCURSAL.dim",
+              "ToolTip": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS\\DIM SUCURSAL.dim [Design]",
+              "RelativeToolTip": "PARCIALSOPORTERECLAMOS\\DIM SUCURSAL.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-02T03:13:03.445Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DIM CLIENTE.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS\\DIM CLIENTE.dim",
+              "RelativeDocumentMoniker": "PARCIALSOPORTERECLAMOS\\DIM CLIENTE.dim",
+              "ToolTip": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS\\DIM CLIENTE.dim [Design]",
+              "RelativeToolTip": "PARCIALSOPORTERECLAMOS\\DIM CLIENTE.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-02T03:12:57.379Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DIM TIEMPO.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS\\DIM TIEMPO.dim",
+              "RelativeDocumentMoniker": "PARCIALSOPORTERECLAMOS\\DIM TIEMPO.dim",
+              "ToolTip": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS\\DIM TIEMPO.dim [Design]",
+              "RelativeToolTip": "PARCIALSOPORTERECLAMOS\\DIM TIEMPO.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-02T03:12:44.8Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Reclamos DW3.cube [Design]",
+              "DocumentMoniker": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS\\Reclamos DW3.cube",
+              "RelativeDocumentMoniker": "PARCIALSOPORTERECLAMOS\\Reclamos DW3.cube",
+              "ToolTip": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS\\Reclamos DW3.cube [Design]",
+              "RelativeToolTip": "PARCIALSOPORTERECLAMOS\\Reclamos DW3.cube [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-02T03:12:38.627Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Reclamos DW3.dsv [Design]",
+              "DocumentMoniker": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS\\Reclamos DW3.dsv",
+              "RelativeDocumentMoniker": "PARCIALSOPORTERECLAMOS\\Reclamos DW3.dsv",
+              "ToolTip": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTERECLAMOS\\PARCIALSOPORTERECLAMOS\\Reclamos DW3.dsv [Design]",
+              "RelativeToolTip": "PARCIALSOPORTERECLAMOS\\Reclamos DW3.dsv [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-02T03:12:24.895Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

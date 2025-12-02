@@ -1,0 +1,148 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A3B30E2-D427-A438-F498-1BB6D15B857F}|PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS.dwproj|C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\DIM PRODUCTO.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{5A3B30E2-D427-A438-F498-1BB6D15B857F}|PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS.dwproj|solutionrelative:PARCIALSOPORTEDEPOSITOS\\DIM PRODUCTO.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A3B30E2-D427-A438-F498-1BB6D15B857F}|PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS.dwproj|C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\DIM CANAL.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{5A3B30E2-D427-A438-F498-1BB6D15B857F}|PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS.dwproj|solutionrelative:PARCIALSOPORTEDEPOSITOS\\DIM CANAL.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A3B30E2-D427-A438-F498-1BB6D15B857F}|PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS.dwproj|C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\DIM MONEDA.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{5A3B30E2-D427-A438-F498-1BB6D15B857F}|PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS.dwproj|solutionrelative:PARCIALSOPORTEDEPOSITOS\\DIM MONEDA.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A3B30E2-D427-A438-F498-1BB6D15B857F}|PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS.dwproj|C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\DIM SUCURSAL.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{5A3B30E2-D427-A438-F498-1BB6D15B857F}|PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS.dwproj|solutionrelative:PARCIALSOPORTEDEPOSITOS\\DIM SUCURSAL.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A3B30E2-D427-A438-F498-1BB6D15B857F}|PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS.dwproj|C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\DIM CLIENTE.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{5A3B30E2-D427-A438-F498-1BB6D15B857F}|PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS.dwproj|solutionrelative:PARCIALSOPORTEDEPOSITOS\\DIM CLIENTE.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A3B30E2-D427-A438-F498-1BB6D15B857F}|PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS.dwproj|C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\DIM TIEMPO.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{5A3B30E2-D427-A438-F498-1BB6D15B857F}|PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS.dwproj|solutionrelative:PARCIALSOPORTEDEPOSITOS\\DIM TIEMPO.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A3B30E2-D427-A438-F498-1BB6D15B857F}|PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS.dwproj|C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\Depositos DW.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{5A3B30E2-D427-A438-F498-1BB6D15B857F}|PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS.dwproj|solutionrelative:PARCIALSOPORTEDEPOSITOS\\Depositos DW.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A3B30E2-D427-A438-F498-1BB6D15B857F}|PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS.dwproj|C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\Depositos DW.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{5A3B30E2-D427-A438-F498-1BB6D15B857F}|PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS.dwproj|solutionrelative:PARCIALSOPORTEDEPOSITOS\\Depositos DW.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DIM PRODUCTO.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\DIM PRODUCTO.dim",
+              "RelativeDocumentMoniker": "PARCIALSOPORTEDEPOSITOS\\DIM PRODUCTO.dim",
+              "ToolTip": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\DIM PRODUCTO.dim [Design]",
+              "RelativeToolTip": "PARCIALSOPORTEDEPOSITOS\\DIM PRODUCTO.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-02T03:27:28.578Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DIM CANAL.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\DIM CANAL.dim",
+              "RelativeDocumentMoniker": "PARCIALSOPORTEDEPOSITOS\\DIM CANAL.dim",
+              "ToolTip": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\DIM CANAL.dim [Design]",
+              "RelativeToolTip": "PARCIALSOPORTEDEPOSITOS\\DIM CANAL.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-02T03:27:21.583Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DIM MONEDA.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\DIM MONEDA.dim",
+              "RelativeDocumentMoniker": "PARCIALSOPORTEDEPOSITOS\\DIM MONEDA.dim",
+              "ToolTip": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\DIM MONEDA.dim [Design]",
+              "RelativeToolTip": "PARCIALSOPORTEDEPOSITOS\\DIM MONEDA.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-02T03:27:02.595Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DIM SUCURSAL.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\DIM SUCURSAL.dim",
+              "RelativeDocumentMoniker": "PARCIALSOPORTEDEPOSITOS\\DIM SUCURSAL.dim",
+              "ToolTip": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\DIM SUCURSAL.dim [Design]",
+              "RelativeToolTip": "PARCIALSOPORTEDEPOSITOS\\DIM SUCURSAL.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-02T03:26:51.02Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DIM CLIENTE.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\DIM CLIENTE.dim",
+              "RelativeDocumentMoniker": "PARCIALSOPORTEDEPOSITOS\\DIM CLIENTE.dim",
+              "ToolTip": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\DIM CLIENTE.dim [Design]",
+              "RelativeToolTip": "PARCIALSOPORTEDEPOSITOS\\DIM CLIENTE.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-02T03:26:37.884Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DIM TIEMPO.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\DIM TIEMPO.dim",
+              "RelativeDocumentMoniker": "PARCIALSOPORTEDEPOSITOS\\DIM TIEMPO.dim",
+              "ToolTip": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\DIM TIEMPO.dim [Design]",
+              "RelativeToolTip": "PARCIALSOPORTEDEPOSITOS\\DIM TIEMPO.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-02T03:26:27.018Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Depositos DW.cube [Design]",
+              "DocumentMoniker": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\Depositos DW.cube",
+              "RelativeDocumentMoniker": "PARCIALSOPORTEDEPOSITOS\\Depositos DW.cube",
+              "ToolTip": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\Depositos DW.cube [Design]",
+              "RelativeToolTip": "PARCIALSOPORTEDEPOSITOS\\Depositos DW.cube [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-02T03:25:09.274Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Depositos DW.dsv [Design]",
+              "DocumentMoniker": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\Depositos DW.dsv",
+              "RelativeDocumentMoniker": "PARCIALSOPORTEDEPOSITOS\\Depositos DW.dsv",
+              "ToolTip": "C:\\Users\\fabia\\source\\repos\\PARCIALSOPORTEDEPOSITOS\\PARCIALSOPORTEDEPOSITOS\\Depositos DW.dsv [Design]",
+              "RelativeToolTip": "PARCIALSOPORTEDEPOSITOS\\Depositos DW.dsv [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-02T03:24:25.138Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
